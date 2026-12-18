@@ -19,3 +19,4 @@
 2026-12-11;iq-capital;partner/iq-capital/04.jpg;partner/iq-capital/story/04.jpg
 2026-12-13;tradersync;partner/tradersync/01.jpg;partner/tradersync/01.jpg
 2026-12-16;iq-capital;partner/iq-capital/01.jpg;partner/iq-capital/story/01.jpg
+2026-12-18;atas;partner/atas/05.jpg;partner/atas/05.jpg
