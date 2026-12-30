@@ -24,3 +24,4 @@
 2026-12-23;iq-capital;partner/iq-capital/02.jpg;partner/iq-capital/story/02.jpg
 2026-12-25;atas;partner/atas/06.jpg;partner/atas/06.jpg
 2026-12-27;iq-capital;partner/iq-capital/03.jpg;partner/iq-capital/story/03.jpg
+2026-12-30;ftmo;partner/ftmo/03.jpg;partner/ftmo/03.jpg
